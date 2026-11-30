@@ -2,8 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://cjingenieria.com.ar/</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/01_ingenieria-de-produccion.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/02_evaluacion-tecnico-economica.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/03_desarrollo-de-producto.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/04_ingenieria-inversa.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/05_analisis-y-simulacion.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/06_materiales-y-tratamientos.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/07_planos-y-documentacion.html</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://cjingenieria.com.ar/servicios/08_ingenieria-de-logistica-y-distribucion.html</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>
