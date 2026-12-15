@@ -1,0 +1,32 @@
+# CJ Ingeniería y Diseño Mecánico
+
+> Departamento externo de ingeniería y diseño mecánico para PyMEs y Micro PyMEs en San Francisco, Córdoba, Argentina. Ayudamos a resolver problemas técnicos, optimizar procesos y desarrollar productos sin los costos fijos de incorporar un ingeniero a tiempo completo.
+
+## Contacto y Ubicación
+
+- **Responsable:** Ing. Carlos J. Sosa
+- **Ubicación:** Alem 655, San Francisco, Córdoba, Argentina
+- **Teléfono / WhatsApp:** +54 3564 595190
+- **Correo electrónico:** cjrsosa@hotmail.com
+- **Sitio web:** https://cjingenieria.com.ar
+
+## Servicios Principales
+
+- **Desarrollo de Producto:** Concepto, diseño 3D, prototipado y planos normatizados listos para fabricación.
+- **Selección de Materiales:** Asesoramiento técnico en materiales y tratamientos térmicos orientados a optimizar costos y prestaciones.
+- **Análisis y Simulación (FEA):** Cálculos de resistencia estructural, fatiga, deformaciones y análisis por elementos finitos.
+- **Planos y Documentación:** Memorias de cálculo, planos normatizados para producción y documentación técnica.
+- **Ingeniería Inversa:** Relevamiento, medición, digitalización y optimización o réplica de piezas y componentes fuera de producción.
+- **Ingeniería de Producción:** Mejora de procesos de fabricación, transformación de la cadena de valor, diseño de utillajes y soporte a proveedores.
+- **Evaluación Técnico-Económica:** Análisis de factibilidad de proyectos de inversión, estimación de costos, análisis de desperdicios, cálculo de retorno (ROI) y apoyo en gestión/reestructuración técnica.
+
+## Planes de Trabajo
+
+- **Plan Start:** Pensado para talleres pequeños o consultas puntuales; incluye optimización básica de tareas operativas, estimación inicial de costos y viabilidad, y soporte técnico por WhatsApp.
+- **Plan PyME:** Acompañamiento regular para optimizar y crecer; suma rediseño y validación económica de mejoras, análisis de desperdicios en procesos e informes técnicos con cálculo de Retorno (ROI).
+- **Plan Industria:** Soporte continuo e integral para operaciones de mayor escala; agrega gestión integral continua de inversiones e implementación avanzada de metodologías Lean.
+- **Plan Proyecto:** Alcance, horas y presupuesto a medida según la necesidad específica de cada proyecto o desarrollo.
+
+## Enlaces del Sitio
+
+- [Sitio Web Oficial](https://cjingenieria.com.ar): Página principal de CJ Ingeniería y Diseño Mecánico.
